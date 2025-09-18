@@ -8,6 +8,9 @@
   },
   "keywords": [],
   "author": "Facundo Zamora",
-  "license": "ISC"
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "helmet": "^3.21.3"
+  }
 }
-
